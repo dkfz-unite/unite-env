@@ -3,6 +3,10 @@ services:
     build:
       context: ./src
       dockerfile: ./Dockerfile
-      args:
-        GITHUB_TOKEN: ${UNITE_GITHUB_TOKEN}
+      secrets:
+        - github_token
     image: unite.portal
+
+secrets:
+  github_token:
+    environment: UNITE_GITHUB_TOKEN

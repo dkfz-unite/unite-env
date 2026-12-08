@@ -49,6 +49,11 @@ component regions containing DNA, including their orientation and exceptions.
 Their relationships are described in the
 [Ensembl core schema](https://github.com/Ensembl/ensembl/blob/release/116/sql/table.sql).
 
+`karyotype` holds the chromosome bands. Ensembl Data reads the centromere
+(bands stained `acen`) from it for the chromosome API used by the genomic
+profile; installations set up before this table was enabled have to rerun the
+three setup scripts.
+
 GRCh37 files are stored in `cache/core37` and imported into
 `homo_sapiens_core_116_37`; GRCh38 uses `cache/core38` and
 `homo_sapiens_core_116_38`. Both databases use the complete upstream schema;

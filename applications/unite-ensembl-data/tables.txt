@@ -35,7 +35,7 @@ gene_attrib
 # identity_xref
 interpro
 # intron_supporting_evidence
-# karyotype
+karyotype
 # map
 # mapping_session
 # mapping_set
